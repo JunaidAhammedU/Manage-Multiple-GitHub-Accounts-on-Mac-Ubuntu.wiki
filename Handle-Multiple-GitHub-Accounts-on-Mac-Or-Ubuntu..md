@@ -1,6 +1,6 @@
-# Managing Multiple GitHub Accounts on Mac and Ubuntu
+# Multiple GitHub Accounts Guide:
 
-This guide walks you through configuring and managing multiple GitHub accounts on a Mac or Ubuntu system. It’s suitable for users needing separate SSH keys for personal and work-related GitHub repositories. 
+This guide walks you through configuring and managing multiple GitHub accounts on a Mac or Ubuntu system. It is suitable for users needing separate SSH keys for personal and work-related GitHub repositories. 
 
 ## Prerequisites
 
